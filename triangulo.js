@@ -1,0 +1,12 @@
+export function classificar(a, b, c) {
+    if (a <= 0 || b <= 0 || c <= 0 || (a + b <= c) || (a + c <= b) || (b + c <= a))
+        return "none";
+
+    if (a === b && b === c) {
+        return "Equilátero.";
+    } else if (a === b || a === c || b === c) {
+        return "Isósceles.";
+    } else {
+        return "Escaleno."
+    }
+}
